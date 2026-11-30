@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Heterogeneous CNN-Transformer Ensemble with Probability-Level Fusion: code and results"
+authors:
+  - family-names: "Tamim"
+    given-names: "Sifatul Islam"
+  - family-names: "Bommagani"
+    given-names: "Naga Jagadesh"
+license: MIT
+repository-code: "https://github.com/sifatul-islam-tamim/mri-cnn-transformer-ensemble"
+preferred-citation:
+  type: conference-paper
+  title: "Heterogeneous CNN-Transformer Ensemble with Probability-Level Fusion: Large-Scale Multi-Class MRI Classification"
+  authors:
+    - family-names: "Tamim"
+      given-names: "Sifatul Islam"
+    - family-names: "Bommagani"
+      given-names: "Naga Jagadesh"
+  collection-title: "IEEE AVSS"
+  year: 2026

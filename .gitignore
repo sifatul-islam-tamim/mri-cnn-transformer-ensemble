@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# weight files are release assets (three of them exceed the 100 MB file limit)
+checkpoints/
+*.pth
+# written by scripts/fig3_seed_stability.py
+figures/*_redrawn.png

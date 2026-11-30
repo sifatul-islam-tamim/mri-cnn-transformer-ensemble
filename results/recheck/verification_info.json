@@ -1,0 +1,52 @@
+{
+ "checksums": {
+  "efficientnet_seed42.pth": {
+   "md5": "d26706689609ee79bdea32b0874a7010",
+   "bytes": 16534103,
+   "copies_found": 2
+  },
+  "efficientnet_seed123.pth": {
+   "md5": "5892016636cf4823f13c153545353cc2",
+   "bytes": 16534469,
+   "copies_found": 2
+  },
+  "efficientnet_seed999.pth": {
+   "md5": "6fdf31ba3548aaf520a062ca41ef1f24",
+   "bytes": 16534469,
+   "copies_found": 2
+  },
+  "effnetv2_seed42.pth": {
+   "md5": "e35a0cffb23514b701ee6059ce4987a1",
+   "bytes": 81812803,
+   "copies_found": 1
+  },
+  "effnetv2_seed123.pth": {
+   "md5": "67aec1e36e349d14652bcdaa0be7fd1d",
+   "bytes": 81813591,
+   "copies_found": 1
+  },
+  "effnetv2_seed999.pth": {
+   "md5": "58a6a918183810c5d7a2695cb7e21b9f",
+   "bytes": 81813591,
+   "copies_found": 1
+  },
+  "swin_seed42.pth": {
+   "md5": "544e357f4db4a4d9865e1899dee04681",
+   "bytes": 110268721,
+   "copies_found": 1
+  },
+  "swin_seed123.pth": {
+   "md5": "014138d65c4cafae7d6e9fc547221fa6",
+   "bytes": 110268900,
+   "copies_found": 1
+  },
+  "swin_seed999.pth": {
+   "md5": "ab856c89c752f13f60bc308c464dff95",
+   "bytes": 110268900,
+   "copies_found": 1
+  }
+ },
+ "timm": "1.0.30",
+ "torch": "2.11.0+cu130",
+ "device": "cuda"
+}

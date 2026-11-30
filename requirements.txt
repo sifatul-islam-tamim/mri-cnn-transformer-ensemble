@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+# only for scripts/evaluate_checkpoints.py and the notebooks
+torch
+torchvision
+timm
